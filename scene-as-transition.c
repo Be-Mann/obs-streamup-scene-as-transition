@@ -426,7 +426,7 @@ static obs_properties_t *scene_as_transition_properties(void *data)
 	obs_property_set_modified_callback(scene, scene_modified);
 
 	obs_property_t *p = obs_properties_add_float(
-		props, "duration", obs_module_text("Transition.Duration"), 0.0, 30000.0,
+		props, "duration", obs_module_text("Transition.Duration"), 0.0, 120000.0,
 		100.0);
 	obs_property_float_set_suffix(p, " ms");
 	obs_property_set_long_description(
